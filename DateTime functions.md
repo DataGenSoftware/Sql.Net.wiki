@@ -6,7 +6,7 @@ Return value: nvarchar(max) <br />
 Examples:<br />
 `SELECT [Sql.Net].[Types.DateTime.ToString] (getdate(), 'yyyy-MM-dd')` <br />
 `SELECT [Sql.Net].[Types.DateTime.ToString] (getdate(), 'mm/dd/yyyy')` <br />
-<br />
+
 ### DaysInMonth <br />
 Full Name: [Types.DateTime.DaysInMonth] <br />
 Schema: [Sql.Net] <br />
