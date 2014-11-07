@@ -1,1 +1,1 @@
-* [DateTime functions](https://github.com/karolhabczyk/sql.net/wiki/Date-functions)
+* [DateTime functions](https://github.com/karolhabczyk/sql.net/wiki/DateTime-functions)
