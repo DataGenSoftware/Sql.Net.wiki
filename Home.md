@@ -1,1 +1,5 @@
 Welcome to the sql.net wiki!
+
+* [Installation](https://github.com/karolhabczyk/sql.net/wiki/Installation)
+* [Functions](https://github.com/karolhabczyk/sql.net/wiki/Functions)
+* [FAQ](https://github.com/karolhabczyk/sql.net/wiki/FAQ)
