@@ -5,4 +5,5 @@ Synonym: [dbo].[join] <br />
 Parameters: @value (nvarchar(max), No default), @delimiter (nvarchar(max), No default) <br />
 Return value: nvarchar(max) <br />
 Examples:<br />
-`` <br />
+`select [Sql.Net].[Aggregate.Join](name, ',') from sys.objects` <br />
+`select [dbo].[join](name, ',') from sys.objects` <br />
