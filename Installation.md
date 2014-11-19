@@ -1,4 +1,6 @@
-sql.net is comaptible with Sql Server 2012.<br />
+sql.net is comaptible with <br />
+* Sql Server 2012
+* Sql Server 2014
 <br />
 To install sql.net you have to:<br />
 1. Download [preinstall script](https://github.com/karolhabczyk/sql.net/blob/master/Sql.Net/Sql%20scripts/Prod/Sql.Net.preinstall.sql) and then run it.<br />
