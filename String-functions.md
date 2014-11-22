@@ -52,7 +52,7 @@ Schema: [Sql.Net] <br />
 Parameters: @text(nvarchar(max), No default), @hash(nvarchar(max), No default) <br />
 Return value: bit <br />
 Examples: <br />
-`SELECT [Sql.Net].[Types.String.MD5VerifyHash] ('Sample text')` <br />
+`SELECT [Sql.Net].[Types.String.MD5VerifyHash] ('Sample text', '1BA249CA5931F3C85FE44D354C2F274D')` <br />
 
 ### PadLeft <br />
 Full Name: [Types.String.PadLeft] <br />
@@ -79,12 +79,12 @@ Examples: <br />
 `SELECT [Sql.Net].[Types.String.SHA1ComputeHash] ('Sample text')` <br />
 
 ### SHA1VerifyHash <br />
-Full Name: [Types.String.SHA1VerifyHash ] <br />
+Full Name: [Types.String.SHA1VerifyHash] <br />
 Schema: [Sql.Net] <br />
 Parameters: @text(nvarchar(max), No default), @hash(nvarchar(max), No default) <br />
 Return value: bit <br />
 Examples: <br />
-`SELECT [Sql.Net].[Types.String.SHA1VerifyHash ] ('Sample text')` <br />
+`SELECT [Sql.Net].[Types.String.SHA1VerifyHash] ('Sample text', '45AA94D570FB86DA79B38A3B7F84F7230C84C01F')` <br />
 
 ### StartsWith <br />
 Full Name: [Types.String.StartsWith] <br />
@@ -101,3 +101,19 @@ Parameters: @text(nvarchar(max), No default), @startText(nvarchar(max), No defau
 Return value: nvarchar(max) <br />
 Examples: <br />
 `SELECT [Sql.Net].[Types.String.TextGetBetweenTexts] ('Sample text', 'Sam', 'ext')` <br />
+
+### TripleDESDecrypt <br />
+Full Name: [Types.String.TripleDESDecrypt] <br />
+Schema: [Sql.Net] <br />
+Parameters: @text(nvarchar(max), No default), @key(nvarchar(max), No default) <br />
+Return value: nvarchar(max)<br />
+Examples: <br />
+`SELECT [Sql.Net].[Types.String.TripleDESDecrypt] ('ROfHSXHVLtORGAPSc0mKvg==', 'key')` <br />
+
+### TripleDESEncrypt <br />
+Full Name: [Types.String.TripleDESEncrypt] <br />
+Schema: [Sql.Net] <br />
+Parameters: @text(nvarchar(max), No default), @key(nvarchar(max), No default) <br />
+Return value: nvarchar(max)<br />
+Examples: <br />
+`SELECT [Sql.Net].[Types.String.TripleDESEncrypt] ('Sample text', 'key')` <br />
