@@ -1,3 +1,27 @@
+### BeginingOfDay <br />
+Full Name: [Types.DateTime.BeginingOfDay] <br />
+Schema: [Sql.Net] <br />
+Parameters: @dateTime(datetime, No default) <br />
+Return value: datetime <br />
+Examples: <br />
+`SELECT [Sql.Net].[Types.DateTime.BeginingOfDay] (getdate())` <br />
+
+### BeginingOfMonth <br />
+Full Name: [Types.DateTime.BeginingOfMonth] <br />
+Schema: [Sql.Net] <br />
+Parameters: @dateTime(datetime, No default) <br />
+Return value: datetime <br />
+Examples: <br />
+`SELECT [Sql.Net].[Types.DateTime.BeginingOfMonth] (getdate())` <br />
+
+### BeginingOfWeek <br />
+Full Name: [Types.DateTime.BeginingOfWeek] <br />
+Schema: [Sql.Net] <br />
+Parameters: @dateTime(datetime, No default) <br />
+Return value: datetime <br />
+Examples: <br />
+`SELECT [Sql.Net].[Types.DateTime.BeginingOfWeek] (getdate())` <br />
+
 ### Date <br />
 Full Name: [Types.DateTime.Date] <br />
 Schema: [Sql.Net] <br />
@@ -24,6 +48,30 @@ Examples: <br />
 `SELECT [Sql.Net].[Types.DateTime.DaysInYear] (2000)` <br />
 `SELECT [Sql.Net].[Types.DateTime.DaysInYear] (2001)` <br />
 `SELECT [Sql.Net].[Types.DateTime.DaysInYear] (2004)` <br />
+
+### EndOfDay <br />
+Full Name: [Types.DateTime.EndOfDay] <br />
+Schema: [Sql.Net] <br />
+Parameters: @dateTime(datetime, No default) <br />
+Return value: datetime <br />
+Examples: <br />
+`SELECT [Sql.Net].[Types.DateTime.EndOfDay] (getdate())` <br />
+
+### EndgOfMonth <br />
+Full Name: [Types.DateTime.EndOfMonth] <br />
+Schema: [Sql.Net] <br />
+Parameters: @dateTime(datetime, No default) <br />
+Return value: datetime <br />
+Examples: <br />
+`SELECT [Sql.Net].[Types.DateTime.EndOfMonth] (getdate())` <br />
+
+### EndOfWeek <br />
+Full Name: [Types.DateTime.EndOfWeek] <br />
+Schema: [Sql.Net] <br />
+Parameters: @dateTime(datetime, No default) <br />
+Return value: datetime <br />
+Examples: <br />
+`SELECT [Sql.Net].[Types.DateTime.EndOfWeek] (getdate())` <br />
 
 ### IsLeapYear <br />
 Full Name: [Types.DateTime.IsLeapYear] <br />
