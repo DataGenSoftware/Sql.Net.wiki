@@ -57,7 +57,7 @@ Return value: datetime <br />
 Examples: <br />
 `SELECT [Sql.Net].[Types.DateTime.EndOfDay] (getdate())` <br />
 
-### EndgOfMonth <br />
+### EndOfMonth <br />
 Full Name: [Types.DateTime.EndOfMonth] <br />
 Schema: [Sql.Net] <br />
 Parameters: @dateTime(datetime, No default) <br />
@@ -72,6 +72,14 @@ Parameters: @dateTime(datetime, No default) <br />
 Return value: datetime <br />
 Examples: <br />
 `SELECT [Sql.Net].[Types.DateTime.EndOfWeek] (getdate())` <br />
+
+### FirstDayOfMonth <br />
+Full Name: [Types.DateTime.FirstDayOfMonth ] <br />
+Schema: [Sql.Net] <br />
+Parameters: @dateTime(datetime, No default) <br />
+Return value: datetime <br />
+Examples: <br />
+`SELECT [Sql.Net].[Types.DateTime.FirstDayOfMonth ] (getdate())` <br />
 
 ### IsLeapYear <br />
 Full Name: [Types.DateTime.IsLeapYear] <br />
@@ -106,6 +114,14 @@ Parameters: @dateTime(datetime, No default) <br />
 Return value: bit <br />
 Examples: <br />
 `SELECT [Sql.Net].[Types.DateTime.IsWeekendDay] (getdate())` <br />
+
+### LastDayOfMonth <br />
+Full Name: [Types.DateTime.LastDayOfMonth] <br />
+Schema: [Sql.Net] <br />
+Parameters: @dateTime(datetime, No default) <br />
+Return value: datetime <br />
+Examples: <br />
+`SELECT [Sql.Net].[Types.DateTime.LastDayOfMonth] (getdate())` <br />
 
 ### TimeOfDay <br />
 Full Name: [Types.DateTime.TimeOfDay] <br />
