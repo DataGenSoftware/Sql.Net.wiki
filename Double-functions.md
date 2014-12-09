@@ -10,6 +10,6 @@ Examples:<br />
 Full Name: [Types.Double.TryParse] <br />
 Schema: [Sql.Net] <br />
 Parameters: @value(nvarchar(max), No default) <br />
-Return value: float<br />
+Return value: float <br />
 Examples:<br />
 `SELECT [Sql.Net].[Types.Double.TryParse] ('13.07')` <br />
