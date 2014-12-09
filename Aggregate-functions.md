@@ -12,8 +12,8 @@ Examples:<br />
 Full Name: [Aggregate.Mode] <br />
 Schema: [Sql.Net] <br />
 Synonym: [dbo].[mode] <br />
-Parameters: @value (nvarchar(max), No default), @delimiter (nvarchar(max), No default) <br />
-Return value: nvarchar(max) <br />
+Parameters: @value sql_variant, No default) <br />
+Return value: sql_variant <br />
 Examples:<br />
 `select [Sql.Net].[Aggregate.Mode](type) from sys.objects` <br />
 `select [dbo].[mode](type) from sys.objects` <br />
