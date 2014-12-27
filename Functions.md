@@ -17,3 +17,5 @@
 * [Single functions](https://github.com/karolhabczyk/sql.net/wiki/Single-functions)
 
 * [Mathematic functions](https://github.com/karolhabczyk/sql.net/wiki/Mathematic-functions)
+
+* [System functions](https://github.com/karolhabczyk/sql.net/wiki/System-functions)
