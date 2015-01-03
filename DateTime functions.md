@@ -81,6 +81,14 @@ Return value: datetime <br />
 Examples: <br />
 `SELECT [Sql.Net].[Types.DateTime.FirstDayOfMonth ] (getdate())` <br />
 
+### IsHoliday <br />
+Full Name: [Types.DateTime.IsHoliday] <br />
+Schema: [Sql.Net] <br />
+Parameters: @dateTime(datetime, No default) <br />
+Return value: bit <br />
+Examples: <br />
+`SELECT [Sql.Net].[Types.DateTime.IsHoliday] (getdate())` <br />
+
 ### IsLeapYear <br />
 Full Name: [Types.DateTime.IsLeapYear] <br />
 Schema: [Sql.Net] <br />
