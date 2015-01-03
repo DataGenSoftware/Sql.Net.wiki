@@ -4,8 +4,8 @@ Schema: [Sql.Net] <br />
 Type: Stored procedure <br />
 Parameters: @dateTime(datetime, No default) <br />
 Examples: <br />
-`declare @dateTime datetime = convert(datetime, '2014-01-01', 120) <br />
-EXECUTE [Sql.Net].[Types.DateTime.HolidayAdd] @dateTime` <br />
+`declare @dateTime datetime = convert(datetime, '2014-01-01', 120)` <br />
+`EXECUTE [Sql.Net].[Types.DateTime.HolidayAdd] @dateTime` <br />
 
 ### HolidayRemove <br />
 Full Name: [Types.DateTime.HolidayRemove] <br />
@@ -13,8 +13,8 @@ Schema: [Sql.Net] <br />
 Type: Stored procedure <br />
 Parameters: @dateTime(datetime, No default) <br />
 Examples: <br />
-`declare @dateTime datetime = convert(datetime, '2014-01-01', 120) <br />
-EXECUTE [Sql.Net].[Types.DateTime.HolidayRemove] @dateTime` <br />
+`declare @dateTime datetime = convert(datetime, '2014-01-01', 120)` <br />
+`EXECUTE [Sql.Net].[Types.DateTime.HolidayRemove] @dateTime` <br />
 
 ### Holidays <br />
 Full Name: [Types.DateTime.Holidays] <br />
