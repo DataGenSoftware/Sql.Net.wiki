@@ -19,3 +19,5 @@
 * [Mathematic functions](https://github.com/karolhabczyk/sql.net/wiki/Mathematic-functions)
 
 * [System functions](https://github.com/karolhabczyk/sql.net/wiki/System-functions)
+
+* [Configuration tables and stored procedures](https://github.com/DataGenSoftware/Sql.Net/wiki/Configuration-tables-and-stored-procedures)
