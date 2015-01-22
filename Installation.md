@@ -1,6 +1,6 @@
 Sql.Net v1.0 is comaptible with: <br />
-* Sql Server 2012 <br />
-* Sql Server 2014 <br />
+Sql Server 2012 <br />
+Sql Server 2014 <br />
 <br />
 To install sql.net you have to:<br />
 1. Download [preinstall script](https://github.com/DataGenSoftware/Sql.Net/raw/v1.0/Sql.Net/Sql%20scripts/Prod/Sql.Net.preinstall.sql) and then run it.<br />
