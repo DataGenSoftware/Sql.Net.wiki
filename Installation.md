@@ -1,4 +1,4 @@
-Sql.Net v1.0 is comaptible with: <br />
+Sql.Net v1.0 is compatible with: <br />
 Sql Server 2012 <br />
 Sql Server 2014 <br />
 <br />
