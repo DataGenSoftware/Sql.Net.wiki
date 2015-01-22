@@ -1,4 +1,4 @@
-Welcome to the sql.net wiki!
+Welcome to the Sql.Net wiki!
 
 * [About](https://github.com/karolhabczyk/sql.net/wiki/About)
 * [Installation](https://github.com/karolhabczyk/sql.net/wiki/Installation)
