@@ -1,3 +1,3 @@
-### What is sql.net?
-sql.net is a framework for Sql Server Developers. 
+### What is Sql.Net?
+Sql.Net is a framework for Sql Server Developers. 
 
