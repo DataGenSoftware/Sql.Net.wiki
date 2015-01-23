@@ -1,9 +1,7 @@
 Sql.Net v1.0 is compatible with: <br />
-Sql Server 2012 <br />
-Sql Server 2014 <br />
+* Sql Server 2012 <br />
+* Sql Server 2014 <br />
 <br />
-To install Sql.Net you have to:<br />
-1. Download [install script] (https://github.com/DataGenSoftware/Sql.Net/raw/v1.0/Sql.Net/Sql%20scripts/Prod/Sql.Net.install.sql) and then run it.<br />
+To install Sql.Net you have to download [install script] (https://github.com/DataGenSoftware/Sql.Net/raw/v1.0/Sql.Net/Sql%20scripts/Prod/Sql.Net.install.sql) and then run it.<br />
 
-To uninstall Sql.Net you have to:<br />
-1. Download [uninstall script](https://github.com/DataGenSoftware/Sql.Net/raw/v1.0/Sql.Net/Sql%20scripts/Prod/Sql.Net.uninstall.sql) and then run it.<br />
+To uninstall Sql.Net you have to download [uninstall script](https://github.com/DataGenSoftware/Sql.Net/raw/v1.0/Sql.Net/Sql%20scripts/Prod/Sql.Net.uninstall.sql) and then run it.<br />
