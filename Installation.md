@@ -1,7 +1,6 @@
 Sql.Net v1.0 is compatible with: <br />
 * Sql Server 2012 <br />
 * Sql Server 2014 <br />
-<br />
 
 Before you install Sql.Net, please read the terms of the [license] (https://raw.githubusercontent.com/DataGenSoftware/Sql.Net/master/license.txt).
 
