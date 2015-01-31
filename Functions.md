@@ -20,4 +20,4 @@
 
 * [System functions](https://github.com/karolhabczyk/sql.net/wiki/System-functions)
 
-* [Configuration tables and stored procedures](https://github.com/DataGenSoftware/Sql.Net/wiki/Configuration-tables-and-stored-procedures)
+* [Configuration tables and stored procedures](https://github.com/DataGenSoftware/Sql.Net/wiki/Configuration-tables,-stored-procedures-and-functions)
