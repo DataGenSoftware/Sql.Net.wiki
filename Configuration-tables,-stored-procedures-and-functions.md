@@ -28,6 +28,15 @@ Type: Stored procedure <br />
 Examples: <br />
 `EXECUTE [Sql.Net].[Configuration.HolidaysClear]` <br />
 
+### SettingGet <br />
+Full Name: [Configuration.SettingGet] <br />
+Schema: [Sql.Net] <br />
+Type: Function <br />
+Parameters: @name(nvarchar(255), No default) <br />
+Return value: nvarchar(max) <br />
+Examples: <br />
+`SELECT [Sql.Net].[Configuration.SettingGet] ('FirstDayOfWeek')` <br />
+
 ### Settings <br />
 Full Name: [Configuration.Settings] <br />
 Schema: [Sql.Net] <br />
