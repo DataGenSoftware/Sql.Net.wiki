@@ -1,3 +1,7 @@
+### Default settings <br />
+FirstDayOfWeek: Monday <br />
+WeekendDays: Saturday|Saunday <br />
+
 ### HolidayAdd <br />
 Full Name: [Configuration.HolidayAdd] <br />
 Schema: [Sql.Net] <br />
