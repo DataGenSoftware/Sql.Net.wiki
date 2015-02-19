@@ -30,6 +30,14 @@ Return value: datetime <br />
 Examples: <br />
 `SELECT [Sql.Net].[Types.DateTime.Date] (getdate())` <br />
 
+### DaysBetweenDates <br />
+Full Name: [Types.DateTime.DaysBetweenDates] <br />
+Schema: [Sql.Net] <br />
+Parameters: @year(int, No default), @month(int, No default) <br />
+Return value: int <br />
+Examples: <br />
+`SELECT [Sql.Net].[Types.DateTime.DaysBetweenDates] (convert(datetime, '20150101', 112), getdate())` <br />
+
 ### DaysInMonth <br />
 Full Name: [Types.DateTime.DaysInMonth] <br />
 Schema: [Sql.Net] <br />
