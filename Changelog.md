@@ -4,3 +4,4 @@ v1.1
 - Added Settings functionality
 - Added FirstDayOfWeek setting and improved date functions
 - Added WeekendDay setting and improved date functions
+- Added resource: Holidays Poland 2015
