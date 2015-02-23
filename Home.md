@@ -1,9 +1,9 @@
 Welcome to the Sql.Net wiki!
 
-* [About](https://github.com/datagensoftware/sql.net/wiki/About)
-* [Installation](https://github.com/datagensoftware/sql.net/wiki/Installation)
-* [Functions](https://github.com/datagensoftware/sql.net/wiki/Functions)
-* [Resources](https://github.com/datagensoftware/sql.net/wiki/Resources)
-* [License](https://github.com/datagensoftware/sql.net/wiki/License)
-* [Changelog](https://github.com/datagensoftware/sql.net/wiki/Changelog)
-* [FAQ](https://github.com/datagensoftware/sql.net/wiki/FAQ)
+* [About](https://github.com/DataGenSoftware/Sql.Net/wiki/About)
+* [Installation](https://github.com/DataGenSoftware/Sql.Net/wiki/Installation)
+* [Functions](https://github.com/DataGenSoftware/Sql.Net/wiki/Functions)
+* [Resources](https://github.com/DataGenSoftware/Sql.Net/wiki/Resources)
+* [License](https://github.com/DataGenSoftware/Sql.Net/wiki/License)
+* [Changelog](https://github.com/DataGenSoftware/Sql.Net/wiki/Changelog)
+* [FAQ](https://github.com/DataGenSoftware/Sql.Net/wiki/FAQ)
