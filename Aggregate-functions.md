@@ -17,3 +17,13 @@ Return value: sql_variant <br />
 Examples:<br />
 `select [Sql.Net].[Aggregate.Mode](type) from sys.objects` <br />
 `select [dbo].[mode](type) from sys.objects` <br />
+
+### Median <br />
+Full Name: [Aggregate.Median] <br />
+Schema: [Sql.Net] <br />
+Synonym: [dbo].[median] <br />
+Parameters: @value decimal(18, 4), No default) <br />
+Return value: decimal(18, 4) <br />
+Examples:<br />
+`select [Sql.Net].[Aggregate.Median](max_length) from sys.identity_columns` <br />
+`select [dbo].[median](max_length) from sys.identity_columns` <br />
