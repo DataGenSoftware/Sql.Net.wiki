@@ -6,4 +6,4 @@ Sql.Net v1.0 compability: <br />
 
 [Install script] (https://github.com/DataGenSoftware/Sql.Net/raw/v1.0/Sql.Net/Sql%20scripts/Prod/Sql.Net.install.sql)
 
-[Uninstall script (https://github.com/DataGenSoftware/Sql.Net/raw/v1.0/Sql.Net/Sql%20scripts/Prod/Sql.Net.uninstall.sql)
+[Uninstall script](https://github.com/DataGenSoftware/Sql.Net/raw/v1.0/Sql.Net/Sql%20scripts/Prod/Sql.Net.uninstall.sql)
