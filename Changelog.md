@@ -1,2 +1,6 @@
 v1.1
-- Added median aggregate function
+- Added Median aggregate function
+- Added DaysBetweenDates date function
+- Added Settings functionality
+- Added FirstDayOfWeek setting and improved date functions
+- Added WeekendDay setting and improved date functions
