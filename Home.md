@@ -5,4 +5,5 @@ Welcome to the Sql.Net wiki!
 * [Functions](https://github.com/karolhabczyk/sql.net/wiki/Functions)
 * [Resources](https://github.com/karolhabczyk/sql.net/wiki/Resources)
 * [License](https://github.com/karolhabczyk/sql.net/wiki/License)
+* [Changelog](https://github.com/karolhabczyk/sql.net/wiki/Changelog)
 * [FAQ](https://github.com/karolhabczyk/sql.net/wiki/FAQ)
