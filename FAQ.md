@@ -1,3 +1,3 @@
 ### What is Sql.Net?
-Sql.Net is a framework for Sql Server Developers. 
+Sql.Net is Sql Server extension for developers. 
 
