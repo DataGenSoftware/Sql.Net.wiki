@@ -4,6 +4,6 @@ Sql.Net v1.1 is compatible with: <br />
 
 Before you install Sql.Net, please read the terms of the [license] (https://raw.githubusercontent.com/DataGenSoftware/Sql.Net/v1.1/license.txt).
 
-To install Sql.Net you have to download [install script] (https://github.com/DataGenSoftware/Sql.Net/raw/v1.1/Sql.Net/Sql%20scripts/Prod/Sql.Net.install.sql) and then run it.<br />
+To install Sql.Net you have to download [install script] (https://raw.githubusercontent.com/DataGenSoftware/Sql.Net/v1.1/Sql.Net/Sql%20scripts/Prod/Sql.Net.install.sql) and then run it.<br />
 
-To uninstall Sql.Net you have to download [uninstall script](https://github.com/DataGenSoftware/Sql.Net/raw/v1.1/Sql.Net/Sql%20scripts/Prod/Sql.Net.uninstall.sql) and then run it.<br />
+To uninstall Sql.Net you have to download [uninstall script](https://raw.githubusercontent.com/DataGenSoftware/Sql.Net/v1.1/Sql.Net/Sql%20scripts/Prod/Sql.Net.uninstall.sql) and then run it.<br />
