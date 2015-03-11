@@ -22,6 +22,14 @@ Return value: datetime <br />
 Examples: <br />
 `SELECT [Sql.Net].[Types.DateTime.BeginingOfWeek] (getdate())` <br />
 
+### BeginingOfYear <br />
+Full Name: [Types.DateTime.BeginingOfYear] <br />
+Schema: [Sql.Net] <br />
+Parameters: @dateTime(datetime, No default) <br />
+Return value: datetime <br />
+Examples: <br />
+`SELECT [Sql.Net].[Types.DateTime.BeginingOfYear] (getdate())` <br />
+
 ### Date <br />
 Full Name: [Types.DateTime.Date] <br />
 Schema: [Sql.Net] <br />
@@ -81,6 +89,14 @@ Return value: datetime <br />
 Examples: <br />
 `SELECT [Sql.Net].[Types.DateTime.EndOfWeek] (getdate())` <br />
 
+### EndOfYear <br />
+Full Name: [Types.DateTime.EndOfYear] <br />
+Schema: [Sql.Net] <br />
+Parameters: @dateTime(datetime, No default) <br />
+Return value: datetime <br />
+Examples: <br />
+`SELECT [Sql.Net].[Types.DateTime.EndOfYear] (getdate())` <br />
+
 ### FirstDayOfMonth <br />
 Full Name: [Types.DateTime.FirstDayOfMonth ] <br />
 Schema: [Sql.Net] <br />
@@ -138,6 +154,15 @@ Parameters: @dateTime(datetime, No default) <br />
 Return value: datetime <br />
 Examples: <br />
 `SELECT [Sql.Net].[Types.DateTime.LastDayOfMonth] (getdate())` <br />
+
+### QuarterNumberOfYear <br />
+Full Name: [Types.DateTime.QuarterNumberOfYear] <br />
+Schema: [Sql.Net] <br />
+Synonym: [dbo].[quarter] <br />
+Parameters: @dateTime(datetime, No default) <br />
+Return value: int <br />
+Examples: <br />
+`SELECT [Sql.Net].[Types.DateTime.QuarterNumberOfYear] (getdate())` <br />
 
 ### TimeOfDay <br />
 Full Name: [Types.DateTime.TimeOfDay] <br />
