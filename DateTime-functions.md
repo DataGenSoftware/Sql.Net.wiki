@@ -41,8 +41,8 @@ Examples: <br />
 ### DaysBetweenDates <br />
 Full Name: [Types.DateTime.DaysBetweenDates] <br />
 Schema: [Sql.Net] <br />
-Parameters: @year(int, No default), @month(int, No default) <br />
-Return value: int <br />
+Parameters: @startDate(datetime, No default), @endDate(datetime, No default) <br />
+Return value: table <br />
 Examples: <br />
 `SELECT [Sql.Net].[Types.DateTime.DaysBetweenDates] (convert(datetime, '20150101', 112), getdate())` <br />
 
