@@ -1,3 +1,9 @@
+v2.0
+
+[Install script] (https://github.com/DataGenSoftware/Sql.Net/raw/v2.0/Sql.Net/Sql%20scripts/Prod/Sql.Net.install.sql)
+
+[Uninstall script](https://github.com/DataGenSoftware/Sql.Net/raw/v2.0/Sql.Net/Sql%20scripts/Prod/Sql.Net.uninstall.sql)
+
 v1.1
 
 [Install script] (https://github.com/DataGenSoftware/Sql.Net/raw/v1.1/Sql.Net/Sql%20scripts/Prod/Sql.Net.install.sql)
