@@ -1,3 +1,12 @@
+v2.0
+- Added Sql Server 2008 R2 compability
+- Shortened function names
+- Improved SettingSet stored procedure
+- Added Median aggregate function
+- Added QuarterNumberOfYear date function
+- Added EndOfYear date function
+- Added BeginingOfYear date function
+
 v1.1
 - Added Median aggregate function
 - Added DaysBetweenDates date function
