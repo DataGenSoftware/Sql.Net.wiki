@@ -1,8 +1,8 @@
-### EnvironmentVariables.Get <br />
-Full Name: [System.EnvironmentVariableGet] <br />
-Schema: [Sql.Net] <br />
+### EnvironmentVariablesGet <br />
+Full Name: [SystemEnvironmentVariableGet] <br />
+Schema: [SqlNet] <br />
 Parameters: @value(nvarchar(max), No default) <br />
 Return value: nvarchar(max) <br />
 Examples: <br />
-`SELECT [Sql.Net].[System.EnvironmentVariableGet] ('OS')` <br />
-`SELECT [Sql.Net].[System.EnvironmentVariableGet] ('SYSTEMDRIVE')` <br />
+`SELECT [SqlNet].[SystemEnvironmentVariableGet] ('OS')` <br />
+`SELECT [SqlNet].[SystemEnvironmentVariableGet] ('SYSTEMDRIVE')` <br />
