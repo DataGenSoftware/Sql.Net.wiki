@@ -1,15 +1,15 @@
 ### ToString <br />
-Full Name: [Single.ToString] <br />
-Schema: [Sql.Net] <br />
+Full Name: [SingleToString] <br />
+Schema: [SqlNet] <br />
 Parameters: @value(real, No default), @format (nvarchar(max), No default) <br />
 Return value: nvarchar(max) <br />
 Examples:<br />
-`SELECT [Sql.Net].[Single.ToString] (13.07, 'N2')` <br />
+`SELECT [SqlNet].[SingleToString] (13.07, 'N2')` <br />
 
 ### TryParse <br />
-Full Name: [Single.TryParse] <br />
-Schema: [Sql.Net] <br />
+Full Name: [SingleTryParse] <br />
+Schema: [SqlNet] <br />
 Parameters: @value(nvarchar(max), No default) <br />
 Return value: real <br />
 Examples:<br />
-`SELECT [Sql.Net].[Single.TryParse] ('13.07')` <br />
+`SELECT [SqlNet].[SingleTryParse] ('13.07')` <br />
