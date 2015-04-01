@@ -9,21 +9,21 @@ Examples:<br />
 `select [SqlNet].[Join](name, ',') from sys.objects` <br />
 
 ### Mode <br />
-Full Name: [Aggregate.Mode] <br />
+Full Name: [AggregateMode] <br />
 Schema: [SqlNet] <br />
 Synonym: [SqlNet].[Mode] <br />
 Parameters: @value sql_variant, No default) <br />
 Return value: sql_variant <br />
 Examples:<br />
-`select [SqlNet].[Aggregate.Mode](type) from sys.objects` <br />
-`select [SqlNet].[mode](type) from sys.objects` <br />
+`select [SqlNet].[AggregateMode](type) from sys.objects` <br />
+`select [SqlNet].[Mode](type) from sys.objects` <br />
 
 ### Median <br />
-Full Name: [Aggregate.Median] <br />
+Full Name: [AggregateMedian] <br />
 Schema: [SqlNet] <br />
 Synonym: [SqlNet].[Median] <br />
 Parameters: @value decimal(18, 4), No default) <br />
 Return value: decimal(18, 4) <br />
 Examples:<br />
-`select [SqlNet].[Aggregate.Median](max_length) from sys.identity_columns` <br />
-`select [SqlNet].[median](max_length) from sys.identity_columns` <br />
+`select [SqlNet].[AggregateMedian](max_length) from sys.identity_columns` <br />
+`select [SqlNet].[Median](max_length) from sys.identity_columns` <br />
