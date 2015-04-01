@@ -1,105 +1,105 @@
 ### IsControl <br />
-Full Name: [Char.IsControl] <br />
-Schema: [Sql.Net] <br />
+Full Name: [CharIsControl] <br />
+Schema: [SqlNet] <br />
 Parameters: @character(nchar(1), No default) <br />
 Return value: bit <br />
 Examples: <br />
-`SELECT [Sql.Net].[Char.IsControl] ('a')` <br />
+`SELECT [SqlNet].[CharIsControl] ('a')` <br />
 
 ### IsDigit <br />
-Full Name: [Char.IsDigit] <br />
-Schema: [Sql.Net] <br />
+Full Name: [CharIsDigit] <br />
+Schema: [SqlNet] <br />
 Parameters: @character(nchar(1), No default) <br />
 Return value: bit <br />
 Examples: <br />
-`SELECT [Sql.Net].[Char.IsDigit] ('a')` <br />
-`SELECT [Sql.Net].[Char.IsDigit] ('7')` <br />
+`SELECT [SqlNet].[CharIsDigit] ('a')` <br />
+`SELECT [SqlNet].[CharIsDigit] ('7')` <br />
 
 ### IsLetter <br />
-Full Name: [Char.IsLetter] <br />
-Schema: [Sql.Net] <br />
+Full Name: [CharIsLetter] <br />
+Schema: [SqlNet] <br />
 Parameters: @character(nchar(1), No default) <br />
 Return value: bit <br />
 Examples: <br />
-`SELECT [Sql.Net].[Char.IsLetter] ('a')` <br />
-`SELECT [Sql.Net].[Char.IsLetter] ('7')` <br />
-`SELECT [Sql.Net].[Char.IsLetter] ('!')` <br />
+`SELECT [SqlNet].[CharIsLetter] ('a')` <br />
+`SELECT [SqlNet].[CharIsLetter] ('7')` <br />
+`SELECT [SqlNet].[CharIsLetter] ('!')` <br />
 
 ### IsLetterOrDigit <br />
-Full Name: [Char.IsLetterOrDigit] <br />
-Schema: [Sql.Net] <br />
+Full Name: [CharIsLetterOrDigit] <br />
+Schema: [SqlNet] <br />
 Parameters: @character(nchar(1), No default) <br />
 Return value: bit <br />
 Examples: <br />
-`SELECT [Sql.Net].[Char.IsLetterOrDigit] ('a')` <br />
-`SELECT [Sql.Net].[Char.IsLetterOrDigit] ('7')` <br />
-`SELECT [Sql.Net].[Char.IsLetterOrDigit] ('!')` <br />
+`SELECT [SqlNet].[CharIsLetterOrDigit] ('a')` <br />
+`SELECT [SqlNet].[CharIsLetterOrDigit] ('7')` <br />
+`SELECT [SqlNet].[CharIsLetterOrDigit] ('!')` <br />
 
 ### IsLower <br />
-Full Name: [Char.IsLower] <br />
-Schema: [Sql.Net] <br />
+Full Name: [CharIsLower] <br />
+Schema: [SqlNet] <br />
 Parameters: @character(nchar(1), No default) <br />
 Return value: bit <br />
 Examples: <br />
-`SELECT [Sql.Net].[Char.IsLower] ('a')` <br />
-`SELECT [Sql.Net].[Char.IsLower] ('A')` <br />
+`SELECT [SqlNet].[CharIsLower] ('a')` <br />
+`SELECT [SqlNet].[CharIsLower] ('A')` <br />
 
 ### IsNumber <br />
-Full Name: [Char.IsNumber] <br />
-Schema: [Sql.Net] <br />
+Full Name: [CharIsNumber] <br />
+Schema: [SqlNet] <br />
 Parameters: @character(nchar(1), No default) <br />
 Return value: bit <br />
 Examples: <br />
-`SELECT [Sql.Net].[Char.IsNumber] ('a')` <br />
-`SELECT [Sql.Net].[Char.IsNumber] ('1')` <br />
-`SELECT [Sql.Net].[Char.IsNumber] ('.')` <br />
+`SELECT [SqlNet].[CharIsNumber] ('a')` <br />
+`SELECT [SqlNet].[CharIsNumber] ('1')` <br />
+`SELECT [SqlNet].[CharIsNumber] ('.')` <br />
 
 ### IsPunctuation <br />
-Full Name: [Char.IsPunctuation] <br />
-Schema: [Sql.Net] <br />
+Full Name: [CharIsPunctuation] <br />
+Schema: [SqlNet] <br />
 Parameters: @character(nchar(1), No default) <br />
 Return value: bit <br />
 Examples: <br />
-`SELECT [Sql.Net].[Char.IsPunctuation] ('a')` <br />
-`SELECT [Sql.Net].[Char.IsPunctuation] (',')` <br />
-`SELECT [Sql.Net].[Char.IsPunctuation] ('.')` <br />
+`SELECT [SqlNet].[CharIsPunctuation] ('a')` <br />
+`SELECT [SqlNet].[CharIsPunctuation] (',')` <br />
+`SELECT [SqlNet].[CharIsPunctuation] ('.')` <br />
 
 ### IsSeparator <br />
-Full Name: [Char.IsSeparator] <br />
-Schema: [Sql.Net] <br />
+Full Name: [CharIsSeparator] <br />
+Schema: [SqlNet] <br />
 Parameters: @character(nchar(1), No default) <br />
 Return value: bit <br />
 Examples: <br />
-`SELECT [Sql.Net].[Char.IsSeparator] ('a')` <br />
-`SELECT [Sql.Net].[Char.IsSeparator] (',')` <br />
-`SELECT [Sql.Net].[Char.IsSeparator] ('.')` <br />
+`SELECT [SqlNet].[CharIsSeparator] ('a')` <br />
+`SELECT [SqlNet].[CharIsSeparator] (',')` <br />
+`SELECT [SqlNet].[CharIsSeparator] ('.')` <br />
 
 
 ### IsSymbol <br />
-Full Name: [Char.IsSymbol] <br />
-Schema: [Sql.Net] <br />
+Full Name: [CharIsSymbol] <br />
+Schema: [SqlNet] <br />
 Parameters: @character(nchar(1), No default) <br />
 Return value: bit <br />
 Examples: <br />
-`SELECT [Sql.Net].[Char.IsSymbol] ('+')` <br />
-`SELECT [Sql.Net].[Char.IsSymbol] ('-')` <br />
-`SELECT [Sql.Net].[Char.IsSymbol] ('.')` <br />
+`SELECT [SqlNet].[CharIsSymbol] ('+')` <br />
+`SELECT [SqlNet].[CharIsSymbol] ('-')` <br />
+`SELECT [SqlNet].[CharIsSymbol] ('.')` <br />
 
 
 ### IsUpper <br />
-Full Name: [Char.IsUpper] <br />
-Schema: [Sql.Net] <br />
+Full Name: [CharIsUpper] <br />
+Schema: [SqlNet] <br />
 Parameters: @character(nchar(1), No default) <br />
 Return value: bit <br />
 Examples: <br />
-`SELECT [Sql.Net].[Char.IsUpper] ('a')` <br />
-`SELECT [Sql.Net].[Char.IsUpper] ('A')` <br />
+`SELECT [SqlNet].[CharIsUpper] ('a')` <br />
+`SELECT [SqlNet].[CharIsUpper] ('A')` <br />
 
 ### IsWhiteSpace <br />
-Full Name: [Char.IsWhiteSpace] <br />
-Schema: [Sql.Net] <br />
+Full Name: [CharIsWhiteSpace] <br />
+Schema: [SqlNet] <br />
 Parameters: @character(nchar(1), No default) <br />
 Return value: bit <br />
 Examples: <br />
-`SELECT [Sql.Net].[Char.IsWhiteSpace] (' ')` <br />
-`SELECT [Sql.Net].[Char.IsWhiteSpace] ('A')` <br />
+`SELECT [SqlNet].[CharIsWhiteSpace] (' ')` <br />
+`SELECT [SqlNet].[CharIsWhiteSpace] ('A')` <br />
