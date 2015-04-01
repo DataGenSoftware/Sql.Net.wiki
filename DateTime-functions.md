@@ -158,7 +158,7 @@ Examples: <br />
 ### QuarterNumberOfYear <br />
 Full Name: [DateTimeQuarterNumberOfYear] <br />
 Schema: [SqlNet] <br />
-Synonym: [dbo].[quarter] <br />
+Synonym: [SqlNet].[Quarter] <br />
 Parameters: @dateTime(datetime, No default) <br />
 Return value: int <br />
 Examples: <br />
