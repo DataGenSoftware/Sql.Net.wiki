@@ -1,15 +1,15 @@
 ### Pi <br />
-Full Name: [Math.Pi] <br />
-Schema: [Sql.Net] <br />
+Full Name: [MathPi] <br />
+Schema: [SqlNet] <br />
 Parameters:<br />
 Return value: float <br />
 Examples:<br />
-`select [Sql.Net].[Math.Pi]()` <br />
+`select [SqlNet].[MathPi]()` <br />
 
 ### E <br />
-Full Name: [Math.E] <br />
-Schema: [Sql.Net] <br />
+Full Name: [MathE] <br />
+Schema: [SqlNet] <br />
 Parameters:<br />
 Return value: float <br />
 Examples:<br />
-`select [Sql.Net].[Math.E]()` <br />
+`select [SqlNet].[MathE]()` <br />
