@@ -1,6 +1,7 @@
 ### BeginingOfDay <br />
 Full Name: [DateTimeBeginingOfDay] <br />
 Schema: [SqlNet] <br />
+Synonym: [SqlNet].[BeginingOfDay] <br />
 Parameters: @dateTime(datetime, No default) <br />
 Return value: datetime <br />
 Examples: <br />
@@ -9,6 +10,7 @@ Examples: <br />
 ### BeginingOfMonth <br />
 Full Name: [DateTimeBeginingOfMonth] <br />
 Schema: [SqlNet] <br />
+Synonym: [SqlNet].[BeginingOfMonth] <br />
 Parameters: @dateTime(datetime, No default) <br />
 Return value: datetime <br />
 Examples: <br />
@@ -17,6 +19,7 @@ Examples: <br />
 ### BeginingOfWeek <br />
 Full Name: [DateTimeBeginingOfWeek] <br />
 Schema: [SqlNet] <br />
+Synonym: [SqlNet].[BeginingOfWeek] <br />
 Parameters: @dateTime(datetime, No default) <br />
 Return value: datetime <br />
 Examples: <br />
@@ -25,6 +28,7 @@ Examples: <br />
 ### BeginingOfYear <br />
 Full Name: [DateTimeBeginingOfYear] <br />
 Schema: [SqlNet] <br />
+Synonym: [SqlNet].[BeginingOfYear] <br />
 Parameters: @dateTime(datetime, No default) <br />
 Return value: datetime <br />
 Examples: <br />
@@ -33,6 +37,7 @@ Examples: <br />
 ### Date <br />
 Full Name: [DateTimeDate] <br />
 Schema: [SqlNet] <br />
+Synonym: [SqlNet].[Date] <br />
 Parameters: @dateTime(datetime, No default) <br />
 Return value: datetime <br />
 Examples: <br />
@@ -41,6 +46,7 @@ Examples: <br />
 ### DaysBetweenDates <br />
 Full Name: [DateTimeDaysBetweenDates] <br />
 Schema: [SqlNet] <br />
+Synonym: [SqlNet].[DaysBetweenDates] <br />
 Parameters: @startDate(datetime, No default), @endDate(datetime, No default) <br />
 Return value: table <br />
 Examples: <br />
@@ -49,6 +55,7 @@ Examples: <br />
 ### DaysInMonth <br />
 Full Name: [DateTimeDaysInMonth] <br />
 Schema: [SqlNet] <br />
+Synonym: [SqlNet].[DaysInMonth] <br />
 Parameters: @year(int, No default), @month(int, No default) <br />
 Return value: int <br />
 Examples: <br />
@@ -58,6 +65,7 @@ Examples: <br />
 ### DaysInYear <br />
 Full Name: [DateTimeDaysInYear] <br />
 Schema: [SqlNet] <br />
+Synonym: [SqlNet].[DaysInYear] <br />
 Parameters: @year(int, No default) <br />
 Return value: int <br />
 Examples: <br />
@@ -68,6 +76,7 @@ Examples: <br />
 ### EndOfDay <br />
 Full Name: [DateTimeEndOfDay] <br />
 Schema: [SqlNet] <br />
+Synonym: [SqlNet].[EndOfDay] <br />
 Parameters: @dateTime(datetime, No default) <br />
 Return value: datetime <br />
 Examples: <br />
@@ -76,6 +85,7 @@ Examples: <br />
 ### EndOfMonth <br />
 Full Name: [DateTimeEndOfMonth] <br />
 Schema: [SqlNet] <br />
+Synonym: [SqlNet].[EndOfMonth] <br />
 Parameters: @dateTime(datetime, No default) <br />
 Return value: datetime <br />
 Examples: <br />
@@ -84,6 +94,7 @@ Examples: <br />
 ### EndOfWeek <br />
 Full Name: [DateTimeEndOfWeek] <br />
 Schema: [SqlNet] <br />
+Synonym: [SqlNet].[EndOfWeek] <br />
 Parameters: @dateTime(datetime, No default) <br />
 Return value: datetime <br />
 Examples: <br />
@@ -92,14 +103,16 @@ Examples: <br />
 ### EndOfYear <br />
 Full Name: [DateTimeEndOfYear] <br />
 Schema: [SqlNet] <br />
+Synonym: [SqlNet].[EndOfYear] <br />
 Parameters: @dateTime(datetime, No default) <br />
 Return value: datetime <br />
 Examples: <br />
 `SELECT [SqlNet].[DateTimeEndOfYear] (getdate())` <br />
 
 ### FirstDayOfMonth <br />
-Full Name: [DateTimeFirstDayOfMonth ] <br />
+Full Name: [DateTimeFirstDayOfMonth] <br />
 Schema: [SqlNet] <br />
+Synonym: [SqlNet].[FirstDayOfMonth] <br />
 Parameters: @dateTime(datetime, No default) <br />
 Return value: datetime <br />
 Examples: <br />
@@ -108,6 +121,7 @@ Examples: <br />
 ### IsHoliday <br />
 Full Name: [DateTimeIsHoliday] <br />
 Schema: [SqlNet] <br />
+Synonym: [SqlNet].[IsHoliday] <br />
 Parameters: @dateTime(datetime, No default) <br />
 Return value: bit <br />
 Examples: <br />
@@ -116,6 +130,7 @@ Examples: <br />
 ### IsLeapYear <br />
 Full Name: [DateTimeIsLeapYear] <br />
 Schema: [SqlNet] <br />
+Synonym: [SqlNet].[IsLeapYear] <br />
 Parameters: @year(int, No default) <br />
 Return value: bit <br />
 Examples: <br />
@@ -126,6 +141,7 @@ Examples: <br />
 ### IsToday <br />
 Full Name: [DateTimeIsToday] <br />
 Schema: [SqlNet] <br />
+Synonym: [SqlNet].[IsToday] <br />
 Parameters: @dateTime(datetime, No default) <br />
 Return value: bit <br />
 Examples: <br />
@@ -134,6 +150,7 @@ Examples: <br />
 ### IsWeekDay <br />
 Full Name: [DateTimeIsWeekDay] <br />
 Schema: [SqlNet] <br />
+Synonym: [SqlNet].[IsWeekDay] <br />
 Parameters: @dateTime(datetime, No default) <br />
 Return value: bit <br />
 Examples: <br />
@@ -142,6 +159,7 @@ Examples: <br />
 ### IsWeekendDay <br />
 Full Name: [DateTimeIsWeekendDay] <br />
 Schema: [SqlNet] <br />
+Synonym: [SqlNet].[IsWeekendDay] <br />
 Parameters: @dateTime(datetime, No default) <br />
 Return value: bit <br />
 Examples: <br />
@@ -150,6 +168,7 @@ Examples: <br />
 ### LastDayOfMonth <br />
 Full Name: [DateTimeLastDayOfMonth] <br />
 Schema: [SqlNet] <br />
+Synonym: [SqlNet].[LastDayOfMonth] <br />
 Parameters: @dateTime(datetime, No default) <br />
 Return value: datetime <br />
 Examples: <br />
@@ -167,6 +186,7 @@ Examples: <br />
 ### TimeOfDay <br />
 Full Name: [DateTimeTimeOfDay] <br />
 Schema: [SqlNet] <br />
+Synonym: [SqlNet].[TimeOfDay] <br />
 Parameters: @dateTime(datetime, No default) <br />
 Return value: time <br />
 Examples: <br />
