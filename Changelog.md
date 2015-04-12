@@ -1,6 +1,6 @@
 v2.0
 - Added Sql Server 2008 R2 compability
-- Shortened function names
+- Shortened function names and added even shorter aliases
 - Improved SettingSet stored procedure
 - Added Median aggregate function
 - Added QuarterNumberOfYear date function
