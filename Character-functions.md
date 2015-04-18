@@ -1,5 +1,6 @@
 ### IsControl <br />
 Full Name: [CharIsControl] <br />
+Synonym: [IsControl] <br />
 Schema: [SqlNet] <br />
 Parameters: @character(nchar(1), No default) <br />
 Return value: bit <br />
@@ -8,6 +9,7 @@ Examples: <br />
 
 ### IsDigit <br />
 Full Name: [CharIsDigit] <br />
+Synonym: [IsDigit] <br />
 Schema: [SqlNet] <br />
 Parameters: @character(nchar(1), No default) <br />
 Return value: bit <br />
@@ -17,6 +19,7 @@ Examples: <br />
 
 ### IsLetter <br />
 Full Name: [CharIsLetter] <br />
+Synonym: [IsLetter] <br />
 Schema: [SqlNet] <br />
 Parameters: @character(nchar(1), No default) <br />
 Return value: bit <br />
@@ -27,6 +30,7 @@ Examples: <br />
 
 ### IsLetterOrDigit <br />
 Full Name: [CharIsLetterOrDigit] <br />
+Synonym: [IsLetterOrDigit] <br />
 Schema: [SqlNet] <br />
 Parameters: @character(nchar(1), No default) <br />
 Return value: bit <br />
@@ -37,6 +41,7 @@ Examples: <br />
 
 ### IsLower <br />
 Full Name: [CharIsLower] <br />
+Synonym: [IsLower] <br />
 Schema: [SqlNet] <br />
 Parameters: @character(nchar(1), No default) <br />
 Return value: bit <br />
@@ -46,6 +51,7 @@ Examples: <br />
 
 ### IsNumber <br />
 Full Name: [CharIsNumber] <br />
+Synonym: [IsNumber] <br />
 Schema: [SqlNet] <br />
 Parameters: @character(nchar(1), No default) <br />
 Return value: bit <br />
@@ -56,6 +62,7 @@ Examples: <br />
 
 ### IsPunctuation <br />
 Full Name: [CharIsPunctuation] <br />
+Synonym: [IsPunctuation] <br />
 Schema: [SqlNet] <br />
 Parameters: @character(nchar(1), No default) <br />
 Return value: bit <br />
@@ -66,6 +73,7 @@ Examples: <br />
 
 ### IsSeparator <br />
 Full Name: [CharIsSeparator] <br />
+Synonym: [IsSeparator] <br />
 Schema: [SqlNet] <br />
 Parameters: @character(nchar(1), No default) <br />
 Return value: bit <br />
@@ -74,9 +82,9 @@ Examples: <br />
 `SELECT [SqlNet].[CharIsSeparator] (',')` <br />
 `SELECT [SqlNet].[CharIsSeparator] ('.')` <br />
 
-
 ### IsSymbol <br />
 Full Name: [CharIsSymbol] <br />
+Synonym: [IsSymbol] <br />
 Schema: [SqlNet] <br />
 Parameters: @character(nchar(1), No default) <br />
 Return value: bit <br />
@@ -85,9 +93,9 @@ Examples: <br />
 `SELECT [SqlNet].[CharIsSymbol] ('-')` <br />
 `SELECT [SqlNet].[CharIsSymbol] ('.')` <br />
 
-
 ### IsUpper <br />
 Full Name: [CharIsUpper] <br />
+Synonym: [IsUpper] <br />
 Schema: [SqlNet] <br />
 Parameters: @character(nchar(1), No default) <br />
 Return value: bit <br />
@@ -97,6 +105,7 @@ Examples: <br />
 
 ### IsWhiteSpace <br />
 Full Name: [CharIsWhiteSpace] <br />
+Synonym: [IsWhiteSpace] <br />
 Schema: [SqlNet] <br />
 Parameters: @character(nchar(1), No default) <br />
 Return value: bit <br />
