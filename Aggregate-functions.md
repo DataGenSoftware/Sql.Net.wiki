@@ -1,7 +1,7 @@
 ### Join <br />
 Full Name: [AggregateJoin] <br />
+Synonym: [Join] <br />
 Schema: [SqlNet] <br />
-Synonym: [SqlNet].[Join] <br />
 Parameters: @value (nvarchar(max), No default), @delimiter (nvarchar(max), No default) <br />
 Return value: nvarchar(max) <br />
 Examples:<br />
@@ -10,8 +10,8 @@ Examples:<br />
 
 ### Mode <br />
 Full Name: [AggregateMode] <br />
+Synonym: [Mode] <br />
 Schema: [SqlNet] <br />
-Synonym: [SqlNet].[Mode] <br />
 Parameters: @value sql_variant, No default) <br />
 Return value: sql_variant <br />
 Examples:<br />
@@ -20,8 +20,8 @@ Examples:<br />
 
 ### Median <br />
 Full Name: [AggregateMedian] <br />
+Synonym: [Median] <br />
 Schema: [SqlNet] <br />
-Synonym: [SqlNet].[Median] <br />
 Parameters: @value decimal(18, 4), No default) <br />
 Return value: decimal(18, 4) <br />
 Examples:<br />
