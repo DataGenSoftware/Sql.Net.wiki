@@ -1,5 +1,6 @@
 ### EnvironmentVariablesGet <br />
 Full Name: [SystemEnvironmentVariableGet] <br />
+Synonym: [EnvironmentVariablesGet] <br />
 Schema: [SqlNet] <br />
 Parameters: @value(nvarchar(max), No default) <br />
 Return value: nvarchar(max) <br />
