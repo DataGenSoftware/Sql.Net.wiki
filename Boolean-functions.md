@@ -9,6 +9,7 @@ Examples: <br />
 
 ### FalseString <br />
 Full Name: [BoolFalseString] <br />
+Synonym: [FalseString] <br />
 Schema: [SqlNet] <br />
 Parameters: <br />
 Return value: nvarchar(max) <br />
@@ -17,6 +18,7 @@ Examples: <br />
 
 ### TrueString <br />
 Full Name: [BoolTrueString] <br />
+Synonym: [TrueString] <br />
 Schema: [SqlNet] <br />
 Parameters: <br />
 Return value: nvarchar(max) <br />
