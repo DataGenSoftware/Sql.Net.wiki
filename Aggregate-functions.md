@@ -1,11 +1,11 @@
 ### Join <br />
-Full Name: [Aggregate.Join] <br />
+Full Name: [AggregateJoin] <br />
 Schema: [SqlNet] <br />
 Synonym: [SqlNet].[Join] <br />
 Parameters: @value (nvarchar(max), No default), @delimiter (nvarchar(max), No default) <br />
 Return value: nvarchar(max) <br />
 Examples:<br />
-`select [SqlNet].[Aggregate.Join](name, ',') from sys.objects` <br />
+`select [SqlNet].[AggregateJoin](name, ',') from sys.objects` <br />
 `select [SqlNet].[Join](name, ',') from sys.objects` <br />
 
 ### Mode <br />
