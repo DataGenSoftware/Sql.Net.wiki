@@ -1,5 +1,6 @@
 ### Contains <br />
 Full Name: [StringContains] <br />
+Synonym: [Contains] <br />
 Schema: [SqlNet] <br />
 Parameters: @text(nvarchar(max), No default), @value(nvarchar(max), No default) <br />
 Return value: bit <br />
@@ -8,6 +9,7 @@ Examples: <br />
 
 ### EndsWith <br />
 Full Name: [StringEndsWith] <br />
+Synonym: [EndsWith] <br />
 Schema: [SqlNet] <br />
 Parameters: @text(nvarchar(max), No default), @value(nvarchar(max), No default) <br />
 Return value: bit <br />
@@ -32,6 +34,7 @@ Examples: <br />
 
 ### LastIndexOf <br />
 Full Name: [StringLastIndexOf] <br />
+Synonym: [LastIndexOf] <br />
 Schema: [SqlNet] <br />
 Parameters: @text(nvarchar(max), No default), @value(nvarchar(max), No default) <br />
 Return value: int <br />
@@ -40,6 +43,7 @@ Examples: <br />
 
 ### MD5ComputeHash <br />
 Full Name: [StringMD5ComputeHash] <br />
+Synonym: [MD5ComputeHash] <br />
 Schema: [SqlNet] <br />
 Parameters: @text(nvarchar(max), No default) <br />
 Return value: nvarchar(max) <br />
@@ -48,6 +52,7 @@ Examples: <br />
 
 ### MD5VerifyHash <br />
 Full Name: [StringMD5VerifyHash] <br />
+Synonym: [MD5VerifyHash] <br />
 Schema: [SqlNet] <br />
 Parameters: @text(nvarchar(max), No default), @hash(nvarchar(max), No default) <br />
 Return value: bit <br />
@@ -56,6 +61,7 @@ Examples: <br />
 
 ### PadLeft <br />
 Full Name: [StringPadLeft] <br />
+Synonym: [PadLeft] <br />
 Schema: [SqlNet] <br />
 Parameters: @text(nvarchar(max), No default), @total(int, No default) <br />
 Return value: nvarchar(max) <br />
@@ -64,6 +70,7 @@ Examples: <br />
 
 ### PadRight <br />
 Full Name: [StringPadRight] <br />
+Synonym: [PadRight] <br />
 Schema: [SqlNet] <br />
 Parameters: @text(nvarchar(max), No default), @total(int, No default) <br />
 Return value: nvarchar(max) <br />
@@ -72,6 +79,7 @@ Examples: <br />
 
 ### SHA1ComputeHash <br />
 Full Name: [StringSHA1ComputeHash] <br />
+Synonym: [SHA1ComputeHash] <br />
 Schema: [SqlNet] <br />
 Parameters: @text(nvarchar(max), No default) <br />
 Return value: nvarchar(max) <br />
@@ -80,6 +88,7 @@ Examples: <br />
 
 ### SHA1VerifyHash <br />
 Full Name: [StringSHA1VerifyHash] <br />
+Synonym: [SHA1VerifyHash] <br />
 Schema: [SqlNet] <br />
 Parameters: @text(nvarchar(max), No default), @hash(nvarchar(max), No default) <br />
 Return value: bit <br />
@@ -88,6 +97,7 @@ Examples: <br />
 
 ### StartsWith <br />
 Full Name: [StringStartsWith] <br />
+Synonym: [StartsWith] <br />
 Schema: [SqlNet] <br />
 Parameters: @text(nvarchar(max), No default), @value(nvarchar(max), No default) <br />
 Return value: bit <br />
@@ -96,6 +106,7 @@ Examples: <br />
 
 ### TextGetBetweenTexts <br />
 Full Name: [StringTextGetBetweenTexts] <br />
+Synonym: [TextGetBetweenTexts] <br />
 Schema: [SqlNet] <br />
 Parameters: @text(nvarchar(max), No default), @startText(nvarchar(max), No default), @endText(nvarchar(max), No default) <br />
 Return value: nvarchar(max) <br />
@@ -104,6 +115,7 @@ Examples: <br />
 
 ### TripleDESDecrypt <br />
 Full Name: [StringTripleDESDecrypt] <br />
+Synonym: [TripleDESDecrypt] <br />
 Schema: [SqlNet] <br />
 Parameters: @text(nvarchar(max), No default), @key(nvarchar(max), No default) <br />
 Return value: nvarchar(max)<br />
@@ -112,6 +124,7 @@ Examples: <br />
 
 ### TripleDESEncrypt <br />
 Full Name: [StringTripleDESEncrypt] <br />
+Synonym: [TripleDESEncrypt] <br />
 Schema: [SqlNet] <br />
 Parameters: @text(nvarchar(max), No default), @key(nvarchar(max), No default) <br />
 Return value: nvarchar(max)<br />
