@@ -28,6 +28,7 @@ Examples:<br />
 
 ### ToWordsPL <br />
 Full Name: [IntToWordsPL] <br />
+Synonym: [ToWordsPL] <br />
 Schema: [SqlNet] <br />
 Parameters: @value(int, No default) <br />
 Return value: nvarchar(max) <br />
