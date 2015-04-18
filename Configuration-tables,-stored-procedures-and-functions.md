@@ -1,9 +1,10 @@
 ### Default settings <br />
-FirstDayOfWeek: Monday <br />
-WeekendDays: Saturday|Saunday <br />
+FirstDayOfWeek: 'Monday' <br />
+WeekendDays: 'Saturday|Saunday' <br />
 
 ### HolidayAdd <br />
 Full Name: [ConfigurationHolidayAdd] <br />
+Synonym: [HolidayAdd] <br />
 Schema: [SqlNet] <br />
 Type: Stored procedure <br />
 Parameters: @dateTime(datetime, Input, No default) <br />
@@ -13,6 +14,7 @@ Examples: <br />
 
 ### HolidayRemove <br />
 Full Name: [ConfigurationHolidayRemove] <br />
+Synonym: [HolidayRemove] <br />
 Schema: [SqlNet] <br />
 Type: Stored procedure <br />
 Parameters: @dateTime(datetime, Input, No default) <br />
@@ -22,11 +24,13 @@ Examples: <br />
 
 ### Holidays <br />
 Full Name: [ConfigurationHolidays] <br />
+Synonym: [Holidays] <br />
 Schema: [SqlNet] <br />
 Type: Table <br />
 
 ### HolidaysClear <br />
 Full Name: [ConfigurationHolidaysClear] <br />
+Synonym: [HolidaysClear] <br />
 Schema: [SqlNet] <br />
 Type: Stored procedure <br />
 Examples: <br />
@@ -34,6 +38,7 @@ Examples: <br />
 
 ### SettingGet <br />
 Full Name: [ConfigurationSettingGet] <br />
+Synonym: [SettingGet] <br />
 Schema: [SqlNet] <br />
 Type: Function <br />
 Parameters: @name(nvarchar(255), No default) <br />
@@ -43,11 +48,13 @@ Examples: <br />
 
 ### Settings <br />
 Full Name: [ConfigurationSettings] <br />
+Synonym: [Settings] <br />
 Schema: [SqlNet] <br />
 Type: Table <br />
 
 ### SettingsClear <br />
 Full Name: [ConfigurationSettingsClear] <br />
+Synonym: [SettingsClear] <br />
 Schema: [SqlNet] <br />
 Type: Stored procedure <br />
 Examples: <br />
@@ -55,6 +62,7 @@ Examples: <br />
 
 ### SettingSet <br />
 Full Name: [ConfigurationSettingSet] <br />
+Synonym: [SettingSet] <br />
 Schema: [SqlNet] <br />
 Type: Stored procedure <br />
 Parameters: @name(nvarchar(255), Input, No default), @value(nvarchar(max), Input, No default) <br />
@@ -63,6 +71,7 @@ Examples: <br />
 
 ### SettingUnset <br />
 Full Name: [ConfigurationSettingUnset] <br />
+Synonym: [SettingUnset] <br />
 Schema: [SqlNet] <br />
 Type: Stored procedure <br />
 Parameters: @name(nvarchar(255), Input, No default) <br />
