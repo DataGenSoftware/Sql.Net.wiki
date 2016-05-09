@@ -1,4 +1,4 @@
-v2.0
+v2.1
 
 [Install script] (https://raw.githubusercontent.com/DataGenSoftware/Sql.Net/v2.1/Sql.Net/Sql.Net.Scripts/Prod/Sql.Net.install.sql)
 
