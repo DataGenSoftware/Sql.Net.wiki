@@ -1,3 +1,7 @@
+v2.1
+- Fixed holidays script for 2015
+- Added holidays script for 2016
+
 v2.0
 - Added Sql Server 2008 R2 compability
 - Shortened function names and added even shorter aliases
