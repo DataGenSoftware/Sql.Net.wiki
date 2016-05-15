@@ -183,6 +183,26 @@ Return value: int <br />
 Examples: <br />
 `SELECT [SqlNet].[DateTimeQuarterNumberOfYear] (getdate())` <br />
 
+### WeekNumberOfYear <br />
+Full Name: [DateTimeWeekNumberOfYear] <br />
+Synonym: [WeekOfYear] <br />
+Schema: [SqlNet] <br />
+Parameters: @dateTime(datetime, No default) <br />
+Return value: int <br />
+Examples: <br />
+`SELECT [SqlNet].[DateTimeWeekNumberOfYear] (getdate())` <br />
+`SELECT [SqlNet].[WeekOfYear] (getdate())` <br />
+
+### DayNumberOfYear <br />
+Full Name: [DateTimeDayNumberOfYear] <br />
+Synonym: [DayOfYear] <br />
+Schema: [SqlNet] <br />
+Parameters: @dateTime(datetime, No default) <br />
+Return value: int <br />
+Examples: <br />
+`SELECT [SqlNet].[DateTimeDayNumberOfYear] (getdate())` <br />
+`SELECT [SqlNet].[DayOfYear] (getdate())` <br />
+
 ### TimeOfDay <br />
 Full Name: [DateTimeTimeOfDay] <br />
 Synonym: [TimeOfDay] <br />
