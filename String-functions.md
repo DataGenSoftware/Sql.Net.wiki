@@ -32,6 +32,28 @@ Return value: nvarchar(max) <br />
 Examples: <br />
 `SELECT [SqlNet].[StringInsert] ('Sample text', 8, 'inserted ')` <br />
 
+### IsNullOrEmpty <br />
+Full Name: [StringIsNullOrEmpty] <br />
+Synonym: [IsNullOrEmpty] <br />
+Schema: [SqlNet] <br />
+Parameters: @text(nvarchar(max), No default) <br />
+Return value: bit <br />
+Examples: <br />
+`SELECT [SqlNet].[StringIsNullOrEmpty] ('')` <br />
+`SELECT [SqlNet].[StringIsNullOrEmpty] (null)` <br />
+`SELECT [SqlNet].[StringIsNullOrEmpty] ('Sample text')` <br />
+
+### IsNullOrWhiteSpace <br />
+Full Name: [StringIsNullOrWhiteSpace] <br />
+Synonym: [IsNullOrWhiteSpace] <br />
+Schema: [SqlNet] <br />
+Parameters: @text(nvarchar(max), No default) <br />
+Return value: bit <br />
+Examples: <br />
+`SELECT [SqlNet].[StringIsNullOrWhiteSpace] (' ')` <br />
+`SELECT [SqlNet].[StringIsNullOrWhiteSpace] (null)` <br />
+`SELECT [SqlNet].[StringIsNullOrWhiteSpace] ('Sample text')` <br />
+
 ### LastIndexOf <br />
 Full Name: [StringLastIndexOf] <br />
 Synonym: [LastIndexOf] <br />
